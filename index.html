@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mohammed Daniyal - Advocate</title>
+    <style>
+        /* Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #000;
+            color: #f5f5f5;
+            scroll-behavior: smooth;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        main {
+            flex: 1;
+        }
+
+        /* Animation */
+        @keyframes fadeInUp {
+            0% {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #000000, #1a1a1a);
+            padding: 0 5%;
+        }
+
+        .hero-content {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            max-width: 1200px;
+            width: 100%;
+            animation: fadeInUp 1s ease-out;
+        }
+
+        .hero-image {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+        }
+
+        .hero-image img {
+            width: 300px;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 5px solid gold;
+            box-shadow: 0 0 15px rgba(255, 215, 0, 0.4);
+        }
+
+        .hero-text {
+            flex: 1;
+            padding: 20px;
+        }
+
+        .hero-text .intro {
+            font-size: 18px;
+            margin-bottom: 10px;
+            color: #ccc;
+        }
+
+        .hero-text h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+            color: gold;
+        }
+
+        .hero-text h3 {
+            font-size: 22px;
+            margin-bottom: 20px;
+            color: #f5f5f5;
+        }
+
+        .contact-btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background: gold;
+            color: black;
+            font-weight: bold;
+            border-radius: 30px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .contact-btn:hover {
+            background: white;
+            color: black;
+        }
+
+        /* Contact Section */
+        .contact-section {
+            background-color: #111;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 20px;
+        }
+
+        .contact-section h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+            color: gold;
+            animation: fadeInUp 1s ease-out;
+        }
+
+        .contact-cards {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            max-width: 1000px;
+            width: 100%;
+            justify-content: center;
+        }
+
+        .contact-card {
+            background: #1a1a1a;
+            padding: 25px;
+            border-radius: 12px;
+            flex: 1 1 250px;
+            text-align: center;
+            color: #f5f5f5;
+            border: 1px solid gold;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .contact-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 4px 20px rgba(255, 215, 0, 0.3);
+        }
+
+        .contact-card h3 {
+            color: gold;
+            margin-bottom: 10px;
+        }
+
+        .contact-card p {
+            font-size: 16px;
+        }
+
+        .contact-card a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .contact-card a:hover {
+            color: gold;
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer.footer-social {
+            background-color: #111;
+            padding: 15px 0;
+            font-size: 14px;
+            color: #ccc;
+            text-align: center;
+        }
+
+        footer.footer-social a {
+            color: gold;
+            text-decoration: none;
+        }
+
+        footer.footer-social a:hover {
+            color: white;
+            text-decoration: underline;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero {
+                text-align: center;
+                padding-top: 50px;
+            }
+
+            .hero-content {
+                flex-direction: column;
+            }
+
+            .hero-image img {
+                width: 220px;
+                height: 220px;
+                margin-bottom: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<main>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-image">
+                <img src="profile.jpg" alt="image">
+            </div>
+            <div class="hero-text">
+                <p class="intro">Hello, I'm</p>
+                <h1>Mohammed Daniyal</h1>
+                <h3>Advocate | BA MSc (Couns Psych) LLB</h3>
+                <a href="#contact" class="contact-btn">Contact Info</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Info Section -->
+    <section id="contact" class="contact-section">
+        <h2>Get In Touch</h2>
+        <div class="contact-cards">
+
+            <!-- Address 1 -->
+            <div class="contact-card">
+                <h3>Address 1</h3>
+                <p>
+                    <a href="https://maps.app.goo.gl/DEfFmxtBXScycKZ29?g_st=iw" target="_blank">
+                        2/1, Nallannan Pillai Street,<br>Saidapet, Vellore-632012
+                    </a>
+                </p>
+            </div>
+
+            <!-- Address 2 -->
+            <div class="contact-card">
+                <h3>Address 2</h3>
+                <p>
+                    <a href="https://maps.app.goo.gl/sqUEQC8UycWAbV4k6?g_st=iw" target="_blank">
+                        26A, East Jones Road,<br>Saidapet, Chennai-600015
+                    </a>
+                </p>
+            </div>
+
+            <!-- Phone -->
+            <div class="contact-card">
+                <h3>Phone</h3>
+                <p>
+                    <a href="https://wa.me/919677601456" target="_blank">9677601456</a><br>
+                    <a href="https://wa.me/919003300040" target="_blank">9003300040</a>
+                </p>
+            </div>
+
+            <!-- Email -->
+            <div class="contact-card">
+                <h3>Email</h3>
+                <p>
+                    <a href="mailto:daniyalmds110@gmail.com">daniyalmds110@gmail.com</a>
+                </p>
+            </div>
+        </div>
+    </section>
+</main>
+<br>
+<br>
+<br>
+<!-- Footer -->
+<footer class="footer-social">
+    Copyright © 2025 Mohammed Daniyal. All Rights Reserved.<br>
+    <span class="credit">Website designed by 
+        <a href="https://tmdtahir21.github.io/tahir_portfolio/" target="_blank">t_md_tahir_21</a>
+    </span>
+</footer>
+
+</body>
+</html>
